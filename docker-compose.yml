@@ -1,0 +1,12 @@
+services:
+  vision:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    environment:
+      VISION_DEVICE: cpu
+      VISION_DB: /app/data/history.sqlite3
+    volumes:
+      - vision-data:/app/data
+volumes:
+  vision-data:

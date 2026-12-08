@@ -1,0 +1,10 @@
+SPDX-License-Identifier: AGPL-3.0-only
+
+The FarsiVision AI project source code is licensed under the GNU Affero General
+Public License, version 3 only. You may redistribute and/or modify it under
+that license's terms. It is distributed WITHOUT ANY WARRANTY.
+
+The complete, authoritative license text is available at:
+https://www.gnu.org/licenses/agpl-3.0.html
+
+Third-party packages, model weights and datasets retain their own licenses.

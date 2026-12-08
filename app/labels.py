@@ -1,0 +1,7 @@
+"""COCO 80 labels in the original class-index order."""
+EN = ('person,bicycle,car,motorcycle,airplane,bus,train,truck,boat,traffic light,fire hydrant,stop sign,parking meter,bench,bird,cat,dog,horse,sheep,cow,elephant,bear,zebra,giraffe,backpack,umbrella,handbag,tie,suitcase,frisbee,skis,snowboard,sports ball,kite,baseball bat,baseball glove,skateboard,surfboard,tennis racket,bottle,wine glass,cup,fork,knife,spoon,bowl,banana,apple,sandwich,orange,broccoli,carrot,hot dog,pizza,donut,cake,chair,couch,potted plant,bed,dining table,toilet,tv,laptop,mouse,remote,keyboard,cell phone,microwave,oven,toaster,sink,refrigerator,book,clock,vase,scissors,teddy bear,hair drier,toothbrush').split(',')
+FA = ('انسان,دوچرخه,خودرو,موتورسیکلت,هواپیما,اتوبوس,قطار,کامیون,قایق,چراغ راهنمایی,شیر آتش‌نشانی,تابلوی ایست,پارکومتر,نیمکت,پرنده,گربه,سگ,اسب,گوسفند,گاو,فیل,خرس,گورخر,زرافه,کوله‌پشتی,چتر,کیف دستی,کراوات,چمدان,فریزبی,اسکی,اسنوبرد,توپ ورزشی,بادبادک,چوب بیسبال,دستکش بیسبال,اسکیت‌برد,تخته موج‌سواری,راکت تنیس,بطری,جام,فنجان,چنگال,چاقو,قاشق,کاسه,موز,سیب,ساندویچ,پرتقال,کلم بروکلی,هویج,هات‌داگ,پیتزا,دونات,کیک,صندلی,مبل,گیاه گلدانی,تخت,میز غذاخوری,توالت,تلویزیون,لپ‌تاپ,ماوس,کنترل,صفحه‌کلید,گوشی همراه,مایکروویو,فر,توستر,سینک,یخچال,کتاب,ساعت,گلدان,قیچی,خرس عروسکی,سشوار,مسواک').split(',')
+LABELS = dict(zip(EN, FA, strict=True))
+EXTRA = {'face':'چهره','fire':'آتش','smoke':'دود','license plate':'پلاک خودرو','plate':'پلاک خودرو','fall':'سقوط احتمالی'}
+def translate(name):
+    return LABELS.get(name, EXTRA.get(name, name))
